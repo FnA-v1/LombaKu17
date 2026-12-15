@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peserta - LombaKu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="peserta">
+  <div id="app">
+    <div class="card">
+      <div class="toolbar">
+        <div class="left">
+          <input id="q" type="search" placeholder="Cari peserta...">
+          <select id="filter">
+            <option value="">Semua status</option>
+            <option>Terverifikasi</option>
+            <option>Menunggu</option>
+            <option>Ditolak</option>
+          </select>
+        </div>
+        <div><span id="total" class="meta" style="margin-right:12px;color:#7a7a85"></span><button class="btn" id="btn-export">Ekspor CSV</button></div>
+      </div>
+      <table>
+        <thead><tr><th>No</th><th>Nama</th><th>Sekolah</th><th>Lomba</th><th>Status</th><th>Aksi</th></tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

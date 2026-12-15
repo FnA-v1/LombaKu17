@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil - LombaKu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="profil">
+  <div id="app">
+    <div class="profile-grid">
+      <div class="card profile-photo">
+        <div class="big" id="big-avatar">A</div>
+        <b id="side-nama"></b>
+        <div class="meta" id="side-email" style="color:#7a7a85;margin-top:4px"></div>
+      </div>
+      <form class="card" id="form-profil">
+        <h3>Informasi Akun</h3>
+        <div class="field"><label>Nama Lengkap</label><input name="nama" required></div>
+        <div class="field"><label>Email</label><input name="email" type="email" required></div>
+        <div class="field"><label>No. Telepon</label><input name="telp"></div>
+        <div class="field"><label>Instansi</label><input name="instansi"></div>
+        <button class="btn" type="submit">Simpan Perubahan</button>
+      </form>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

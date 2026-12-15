@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kelola Lomba - LombaKu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="kelola">
+  <div id="app">
+    <div class="card">
+      <div class="toolbar">
+        <h3 style="margin:0">Daftar Lomba</h3>
+        <button class="btn" id="btn-tambah">+ Tambah Lomba</button>
+      </div>
+      <table>
+        <thead><tr><th>Nama Lomba</th><th>Kategori</th><th>Tanggal</th><th>Kuota</th><th>Status</th><th>Aksi</th></tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+
+    <div class="modal-bg" id="modal">
+      <form class="modal" id="form-lomba">
+        <h3 id="modal-title">Tambah Lomba</h3>
+        <div class="field"><label>Nama Lomba</label><input name="nama" required></div>
+        <div class="field"><label>Kategori</label>
+          <select name="kategori"><option>Akademik</option><option>Desain</option><option>Seni</option><option>Olahraga</option><option>Teknologi</option></select>
+        </div>
+        <div class="field"><label>Tanggal</label><input name="tanggal" type="date" required></div>
+        <div class="field"><label>Kuota Peserta</label><input name="kuota" type="number" min="1" required></div>
+        <div class="field"><label>Status</label>
+          <select name="status"><option>Dibuka</option><option>Ditutup</option></select>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn outline" id="btn-batal">Batal</button>
+          <button type="submit" class="btn">Simpan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

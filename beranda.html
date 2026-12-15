@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beranda - LombaKu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="beranda">
+  <div id="app">
+    <div class="grid cols-4" style="margin-bottom:16px">
+      <div class="card stat"><div class="num" id="st-lomba">0</div><div class="lbl">Total Lomba</div></div>
+      <div class="card stat"><div class="num" id="st-peserta">0</div><div class="lbl">Total Peserta</div></div>
+      <div class="card stat"><div class="num" id="st-verif">0</div><div class="lbl">Terverifikasi</div></div>
+      <div class="card stat"><div class="num" id="st-final">0</div><div class="lbl">Finalis</div></div>
+    </div>
+    <div class="grid cols-2">
+      <div class="card"><h3>Lomba Berlangsung</h3><div id="lomba-berjalan"></div></div>
+      <div class="card"><h3>Peserta Terbaru</h3><div id="peserta-terbaru"></div></div>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

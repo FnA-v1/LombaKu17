@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - LombaKu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+  <div class="login-page">
+    <form class="login-card" id="login-form" autocomplete="off">
+      <div class="brand">Lomba<b>Ku</b></div>
+      <p class="tag">Masuk ke panel admin</p>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="admin@lombaku.id" required>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="••••••••" required>
+      </div>
+      <div class="err" id="login-err">Email atau password salah.</div>
+      <button class="btn block" type="submit">Masuk</button>
+      <p class="tag" style="margin-top:14px;font-size:11px">Demo: admin@lombaku.id / admin123</p>
+    </form>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>
